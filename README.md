@@ -53,13 +53,14 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-
+<img width="1280" height="578" alt="image" src="https://github.com/user-attachments/assets/bc9abee6-4be5-44ae-97c8-b93e8dbbf69f" />
 
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
+<img width="1280" height="623" alt="image" src="https://github.com/user-attachments/assets/8335d00b-dd42-41da-9115-a8de45c0b352" />
 
 
 
@@ -67,14 +68,14 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier without filter
 
-
+<img width="1280" height="583" alt="image" src="https://github.com/user-attachments/assets/b58ff058-f1d6-4c28-93fd-518c968e6725" />
 
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
-
+<img width="1177" height="592" alt="image" src="https://github.com/user-attachments/assets/cfbe7dd8-e5c1-47a3-a02e-3fa41c07c914" />
 
 
 **Figure 4:** Full wave bridge rectifier with filter
@@ -94,7 +95,8 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 ### Half wave rectifier with filter – waveform
 
 <img width="1080" height="908" alt="image" src="https://github.com/user-attachments/assets/57a8f76d-0222-4d01-9d4c-2d47f083c27c" />
-<img width="1080" height="676" alt="image" src="https://github.com/user-attachments/assets/f5708e7b-f014-48b8-85e3-3a33d088efc6" />
+<img width="1600" height="870" alt="WhatsApp Image 2026-12-04 at 3 56 34 PM" src="https://github.com/user-attachments/assets/02568e5a-05de-440f-a83a-6db6051bc62f" />
+
 
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
@@ -152,8 +154,8 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
 
-
-
+<img width="974" height="1280" alt="image" src="https://github.com/user-attachments/assets/1de0b807-3ef0-480f-8d20-85b6ed1513d1" />
+<img width="957" height="1280" alt="image" src="https://github.com/user-attachments/assets/e5ee645e-b121-42e8-9216-06c2d1ff74e7" />
 
 ## RESULT
 
